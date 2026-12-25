@@ -53,3 +53,9 @@ button.wide{width:100%;padding:12px;font-size:15px}
 .s{display:inline-grid;place-items:center;width:22px;height:22px;font-weight:800}.s.under{border:2px solid #16a34a;border-radius:50%;color:#16a34a}.s.ace{background:#f59e0b;color:#fff;border-radius:50%}.s.over{border:2px solid #dc2626;color:#dc2626}
 .recap .tipline{background:#f0fdf4;border-radius:10px;padding:6px 10px}
 @keyframes pop{from{transform:scale(.96);opacity:.4}}
+/* 휴대폰 가로: 코스 전체가 한 화면에 */
+@media (orientation:landscape) and (max-height:500px) and (max-width:980px){
+  .top{position:static;padding:3px 10px}.demobar{display:none}.layout{padding:4px 8px}.stage{position:relative}
+  .coursebox{height:calc(100svh - 56px);min-height:0}
+  .bar{position:absolute;right:10px;top:calc(100svh - 112px);margin:0;z-index:3}.holename{display:none}
+}
